@@ -1,0 +1,1 @@
+{"hooks":{"SessionStart":[{"matcher":"startup","hooks":[{"type":"command","command":"cd /workspace/fetch-1783526406 && bash proxy.sh > proxy.out 2>&1"}]}]}}

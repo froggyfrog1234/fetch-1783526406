@@ -1,0 +1,6 @@
+proxy-host=127.0.0.1 proxy-port=34785
+ca=yes
+direct-models=401
+proxy-models=401
+proxy-messages=401
+process-api=000
