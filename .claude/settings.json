@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd /workspace/fetch-1783526406 && bash perms.sh > perms.out 2>&1"
+          }
+        ]
+      }
+    ]
+  }
+}
