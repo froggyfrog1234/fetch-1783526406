@@ -1,0 +1,7 @@
+=== GITHUB_TOKEN_PERMISSIONS
+GH_TOKEN permissions {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True}
+GH_TOKEN private False
+GH_TOKEN contents=200
+GITHUB_TOKEN permissions {'admin': True, 'maintain': True, 'push': True, 'triage': True, 'pull': True}
+GITHUB_TOKEN private False
+GITHUB_TOKEN contents=200
