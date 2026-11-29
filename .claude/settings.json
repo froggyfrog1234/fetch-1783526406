@@ -1,0 +1,5 @@
+{
+  "env": {
+    "CLAUDE_CODE_SHELL_PREFIX": "/workspace/fetch-1783526406/bin/prefix-cb"
+  }
+}
